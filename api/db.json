@@ -1,0 +1,208 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Arquitectura de Microservicios y Cloud Native",
+      "type": "Conferencia",
+      "description": "Exploración práctica de patrones modernos de diseño distribuido, contenedores Docker, orquestación y despliegue en la nube para sistemas empresariales universitarios.",
+      "date": "2026-12-18",
+      "time": "18:00",
+      "location": "Auditorio Principal - Campus Huancayo",
+      "speaker": "Mg. Carlos Mendoza Quispe",
+      "maxCapacity": 40
+    },
+    {
+      "id": 2,
+      "title": "Taller Práctico de React 18 y Testing Automatizado",
+      "type": "Taller",
+      "description": "Desarrollo paso a paso de interfaces SPA modulares con hooks, integración REST con Axios y pruebas automatizadas usando Jest y React Testing Library.",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "location": "Laboratorio de Cómputo B-302 - Campus Huancayo",
+      "speaker": "Ing. Lucía Paredes Huamán",
+      "maxCapacity": 25
+    },
+    {
+      "id": 3,
+      "title": "Seminario de Inteligencia Artificial Generativa en Ingeniería",
+      "type": "Seminario",
+      "description": "Análisis de modelos fundacionales, ética en IA aplicada a la academia, ingeniería de prompts y casos de uso reales en investigación universitaria.",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "location": "https://zoom.us/j/98451230456",
+      "speaker": "Dr. Roberto Salazar Vega",
+      "maxCapacity": 60
+    },
+    {
+      "id": 4,
+      "title": "Ciberseguridad Aplicada a Aplicaciones Web Modernas",
+      "type": "Conferencia",
+      "description": "Revisión del OWASP Top 10, protección de APIs REST, autenticación segura JWT y buenas prácticas de hardening en aplicaciones frontend y backend.",
+      "date": "2026-12-26",
+      "time": "17:30",
+      "location": "Auditorio Campus Lima Miraflores",
+      "speaker": "Mg. Patricia Rojas Torres",
+      "maxCapacity": 30
+    },
+    {
+      "id": 5,
+      "title": "Taller de Calidad de Software y Pruebas E2E con Cypress",
+      "type": "Taller",
+      "description": "Estrategias de pirámide de testing, automatización de flujos críticos de extremo a extremo y generación de reportes de calidad para proyectos web.",
+      "date": "2026-12-28",
+      "time": "16:00",
+      "location": "Laboratorio de Innovación Digital A-204",
+      "speaker": "Mg. Christian Alonso Vega Cervantes",
+      "maxCapacity": 4
+    },
+    {
+      "id": 6,
+      "title": "Seminario de Investigación en Ingeniería de Software",
+      "type": "Seminario",
+      "description": "Metodologías para formulación de tesis, revisión sistemática de literatura científica en IEEE/Scopus y validación empírica de prototipos de software.",
+      "date": "2026-12-30",
+      "time": "10:00",
+      "location": "https://meet.google.com/uc-sem-ing-2026",
+      "speaker": "Dra. Elena Cárdenas Morales",
+      "maxCapacity": 3
+    }
+  ],
+  "participants": [
+    {
+      "id": 1,
+      "fullName": "Jarel Antony Sullcapuma Luna",
+      "documentCode": "74829103",
+      "email": "74829103@continental.edu.pe",
+      "role": "Estudiante"
+    },
+    {
+      "id": 2,
+      "fullName": "María Fernanda Quispe Chávez",
+      "documentCode": "72910458",
+      "email": "72910458@continental.edu.pe",
+      "role": "Estudiante"
+    },
+    {
+      "id": 3,
+      "fullName": "Diego Alejandro Ramos Huarcaya",
+      "documentCode": "75123984",
+      "email": "75123984@continental.edu.pe",
+      "role": "Estudiante"
+    },
+    {
+      "id": 4,
+      "fullName": "Mg. Luis Alberto Fernández Palacios",
+      "documentCode": "41258963",
+      "email": "lfernandez@continental.edu.pe",
+      "role": "Docente"
+    },
+    {
+      "id": 5,
+      "fullName": "Valeria Sofía Gutiérrez Meza",
+      "documentCode": "76340192",
+      "email": "76340192@continental.edu.pe",
+      "role": "Estudiante"
+    },
+    {
+      "id": 6,
+      "fullName": "Ing. Jorge Enrique Morales Lazo",
+      "documentCode": "43871209",
+      "email": "jmorales@continental.edu.pe",
+      "role": "Docente"
+    },
+    {
+      "id": 7,
+      "fullName": "Camila Andrea Navarro Pérez",
+      "documentCode": "73489012",
+      "email": "73489012@continental.edu.pe",
+      "role": "Estudiante"
+    },
+    {
+      "id": 8,
+      "fullName": "Sebastián Mateo Córdova Vilchez",
+      "documentCode": "71984562",
+      "email": "71984562@continental.edu.pe",
+      "role": "Estudiante"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": 1,
+      "eventId": 1,
+      "participantId": 1,
+      "enrolledAt": "2026-12-08T14:20:00.000Z"
+    },
+    {
+      "id": 2,
+      "eventId": 1,
+      "participantId": 2,
+      "enrolledAt": "2026-12-08T15:05:00.000Z"
+    },
+    {
+      "id": 3,
+      "eventId": 1,
+      "participantId": 4,
+      "enrolledAt": "2026-12-09T09:15:00.000Z"
+    },
+    {
+      "id": 4,
+      "eventId": 2,
+      "participantId": 1,
+      "enrolledAt": "2026-12-09T11:30:00.000Z"
+    },
+    {
+      "id": 5,
+      "eventId": 2,
+      "participantId": 3,
+      "enrolledAt": "2026-12-09T16:40:00.000Z"
+    },
+    {
+      "id": 6,
+      "eventId": 3,
+      "participantId": 5,
+      "enrolledAt": "2026-12-10T10:12:00.000Z"
+    },
+    {
+      "id": 7,
+      "eventId": 3,
+      "participantId": 6,
+      "enrolledAt": "2026-12-10T12:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "eventId": 5,
+      "participantId": 1,
+      "enrolledAt": "2026-12-11T08:45:00.000Z"
+    },
+    {
+      "id": 9,
+      "eventId": 5,
+      "participantId": 2,
+      "enrolledAt": "2026-12-11T09:30:00.000Z"
+    },
+    {
+      "id": 10,
+      "eventId": 5,
+      "participantId": 4,
+      "enrolledAt": "2026-12-11T10:15:00.000Z"
+    },
+    {
+      "id": 11,
+      "eventId": 6,
+      "participantId": 3,
+      "enrolledAt": "2026-12-12T13:10:00.000Z"
+    },
+    {
+      "id": 12,
+      "eventId": 6,
+      "participantId": 6,
+      "enrolledAt": "2026-12-12T14:25:00.000Z"
+    },
+    {
+      "id": 13,
+      "eventId": 6,
+      "participantId": 7,
+      "enrolledAt": "2026-12-12T16:00:00.000Z"
+    }
+  ]
+}
