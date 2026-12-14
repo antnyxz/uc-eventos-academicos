@@ -1,0 +1,277 @@
+:root {
+  --uc-navy: #1b2a4a;
+  --uc-navy-dark: #111c33;
+  --uc-violet: #6d28d9;
+  --uc-violet-hover: #5b21b6;
+  --uc-violet-soft: #ede9fe;
+  --uc-surface: #f8fafc;
+  --uc-card: #ffffff;
+  --uc-border: #e2e8f0;
+  --uc-text: #0f172a;
+  --uc-muted: #64748b;
+  --uc-success: #059669;
+  --uc-warning: #d97706;
+  --uc-danger: #dc2626;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--uc-surface);
+  color: var(--uc-text);
+  min-height: 100vh;
+}
+
+/* Navbar institucional */
+.uc-navbar {
+  background: linear-gradient(135deg, var(--uc-navy-dark) 0%, var(--uc-navy) 100%);
+  border-bottom: 3px solid var(--uc-violet);
+}
+
+.uc-brand-badge {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--uc-violet) 0%, #8b5cf6 100%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+}
+
+.uc-nav-link {
+  color: rgba(255, 255, 255, 0.82) !important;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  padding: 0.45rem 0.9rem !important;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.uc-nav-link:hover {
+  color: #ffffff !important;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.uc-nav-link.active {
+  color: #ffffff !important;
+  background-color: var(--uc-violet);
+}
+
+/* Botones personalizados */
+.btn-uc-primary {
+  background-color: var(--uc-violet);
+  border-color: var(--uc-violet);
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.btn-uc-primary:hover,
+.btn-uc-primary:focus {
+  background-color: var(--uc-violet-hover);
+  border-color: var(--uc-violet-hover);
+  color: #ffffff;
+}
+
+.btn-uc-primary:disabled {
+  background-color: #a78bfa;
+  border-color: #a78bfa;
+  color: #ffffff;
+}
+
+.btn-uc-outline {
+  color: var(--uc-navy);
+  border-color: var(--uc-border);
+  background-color: #ffffff;
+  font-weight: 500;
+}
+
+.btn-uc-outline:hover {
+  background-color: #f1f5f9;
+  border-color: #cbd5e1;
+  color: var(--uc-navy-dark);
+}
+
+/* Encabezado de página */
+.uc-page-header {
+  background-color: var(--uc-card);
+  border: 1px solid var(--uc-border);
+  border-radius: 0.875rem;
+  padding: 1.5rem;
+}
+
+/* Tarjetas KPI */
+.uc-stat-card {
+  background-color: var(--uc-card);
+  border: 1px solid var(--uc-border);
+  border-radius: 0.875rem;
+  padding: 1.1rem 1.25rem;
+  height: 100%;
+  transition: border-color 0.15s ease;
+}
+
+.uc-stat-card:hover {
+  border-color: #cbd5e1;
+}
+
+.uc-stat-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.uc-stat-value {
+  font-variant-numeric: tabular-nums;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--uc-navy);
+}
+
+/* Tarjetas de eventos */
+.uc-event-card {
+  background-color: var(--uc-card);
+  border: 1px solid var(--uc-border);
+  border-radius: 0.875rem;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.uc-event-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px -10px rgba(15, 23, 42, 0.12);
+  border-color: #cbd5e1;
+}
+
+.uc-line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Badges por tipo de evento */
+.badge-type-conferencia {
+  background-color: #ede9fe;
+  color: #5b21b6;
+  border: 1px solid #ddd6fe;
+}
+
+.badge-type-taller {
+  background-color: #d1fae5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+.badge-type-seminario {
+  background-color: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fde68a;
+}
+
+/* Badges por rol de participante */
+.badge-role-estudiante {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.badge-role-docente {
+  background-color: #f3e8ff;
+  color: #6b21a8;
+}
+
+/* Barra de capacidad */
+.uc-capacity-progress {
+  height: 7px;
+  border-radius: 999px;
+  background-color: #e2e8f0;
+  overflow: hidden;
+}
+
+/* Modales controlados con React */
+.uc-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.55);
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.uc-modal-dialog {
+  width: 100%;
+  max-width: 680px;
+  margin: auto;
+}
+
+.uc-modal-dialog-sm {
+  max-width: 460px;
+}
+
+.uc-modal-content {
+  background-color: #ffffff;
+  border-radius: 0.875rem;
+  border: 1px solid var(--uc-border);
+  box-shadow: 0 24px 48px -12px rgba(15, 23, 42, 0.25);
+  overflow: hidden;
+}
+
+/* Empty state */
+.uc-empty-state {
+  background-color: var(--uc-card);
+  border: 1px dashed #cbd5e1;
+  border-radius: 0.875rem;
+  padding: 3rem 1.5rem;
+}
+
+.uc-empty-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: var(--uc-violet-soft);
+  color: var(--uc-violet);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+}
+
+/* Tablas responsivas */
+.uc-table-card {
+  background-color: var(--uc-card);
+  border: 1px solid var(--uc-border);
+  border-radius: 0.875rem;
+  overflow: hidden;
+}
+
+.uc-table thead th {
+  background-color: #f8fafc;
+  color: var(--uc-muted);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 600;
+  border-bottom: 1px solid var(--uc-border);
+  padding: 0.85rem 1rem;
+}
+
+.uc-table tbody td {
+  padding: 0.9rem 1rem;
+  vertical-align: middle;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+/* Footer */
+.uc-footer {
+  border-top: 1px solid var(--uc-border);
+  background-color: #ffffff;
+  color: var(--uc-muted);
+  font-size: 0.875rem;
+}
